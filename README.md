@@ -15,7 +15,7 @@ Bienvenue dans **mon petit domaine** numérique, où la synthwave rencontre le c
 Fan inconditionnel d’univers **chill et rétro-futuristes**, je crée des projets web (HTML/CSS/JS) par passion, avec une touche d’esthétique synthwave. J’ai suivi une formation en front-end, mais j’ai préféré **apprendre à mon rythme**, loin des carcans professionnels.
                         
                         A huge fan of **chill and retro-futuristic vibes**, I create web projects (HTML/CSS/JS) out of passion, with a touch of synthwave aesthetics.  
-I started a front-end training but preferred **learning at my own pace**, far from rigid professional frameworks.
+                        I started a front-end training but preferred **learning at my own pace**, far from rigid professional frameworks.
 
 Je travaille **peu, mais avec efficacité** : chaque ligne de code compte.
                        
